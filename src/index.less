@@ -1,6 +1,4 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 /* 默认深色主题 */
 body {
@@ -9,12 +7,42 @@ body {
   color: #e3e3e3;
   overflow: hidden;
   user-select: none;
+  -webkit-user-select: none;
 }
 
 /* 浅色主题 - 现代美观的颜色方案 */
 body.theme-light {
   background-color: #f8fafc !important;
   color: #1e293b !important;
+}
+
+/* 深色主题下的组件样式 */
+body.theme-dark .bg-gs-bg {
+  background-color: #131314 !important;
+}
+
+body.theme-dark .bg-gs-surface {
+  background-color: #1e1f20 !important;
+}
+
+body.theme-dark .bg-gs-hover {
+  background-color: #2d2e31 !important;
+}
+
+body.theme-dark .border-gs-border {
+  border-color: #444746 !important;
+}
+
+body.theme-dark .text-gs-text {
+  color: #e3e3e3 !important;
+}
+
+body.theme-dark .text-gs-dim {
+  color: #c4c7c5 !important;
+}
+
+body.theme-dark .text-white {
+  color: #e3e3e3 !important;
 }
 
 /* 浅色主题下的组件样式 */

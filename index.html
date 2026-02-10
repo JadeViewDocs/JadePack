@@ -5,64 +5,6 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Jade Build Console</title>
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              gs: {
-                bg: '#131314',       // 主背景
-                surface: '#1e1f20',  // 组件背景
-                hover: '#2d2e31',    // 悬停
-                active: '#333537',   // 选中状态
-                border: '#444746',   // 边框
-                text: '#e3e3e3',     // 主文字
-                dim: '#c4c7c5',      // 次要文字
-              },
-              brand: {
-                blue: '#8ab4f8',     // 品牌蓝
-                hover: '#aecbfa',
-              }
-            }
-          }
-        }
-      }
-    </script>
-    <style type="text/tailwindcss">
-      @layer utilities {
-        .app-drag { -webkit-app-region: drag; }
-        .no-drag { -webkit-app-region: no-drag; }
-        .win-control {
-          height: 100%;
-          width: 46px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          transition: background-color 0.1s;
-          color: #e3e3e3;
-          font-size: 14px;
-        }
-        .win-control:hover { background-color: rgba(255, 255, 255, 0.06); }
-        .win-close:hover { background-color: #e81123 !important; color: white; }
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: transparent; }
-        ::-webkit-scrollbar-thumb { background: #444746; border-radius: 3px; }
-        ::-webkit-scrollbar-thumb:hover { background: #5e5e5e; }
-        .page-section { display: none; animation: fadeIn 0.2s ease-out; }
-        .page-section.active { display: flex; flex-direction: column; height: 100%; }
-        @keyframes fadeIn {
-          from { opacity: 0; transform: translateY(5px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
-        .nav-item.active {
-          background-color: rgba(138, 180, 248, 0.15);
-          color: #8ab4f8;
-        }
-        .nav-item.active i { color: #8ab4f8; }
-      }
-    </style>
   </head>
   <body>
     <div id="root"></div>
